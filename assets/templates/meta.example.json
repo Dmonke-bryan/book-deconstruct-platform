@@ -1,0 +1,33 @@
+{
+  "book": {
+    "id": "<拼音短横线>",
+    "title": "<书名>",
+    "subtitle": "<副标题或英文名>",
+    "author": "<作者>",
+    "translator": "<译者 / 出版社>",
+    "year": "<年份>",
+    "cover": {
+      "tone": "#7c3aed",
+      "tone2": "#db2777",
+      "badge": "<2-4 字定位>",
+      "glyph": "<单字>"
+    },
+    "summary": "80–140 字：这本书主张什么、怎么展开、读完能改变什么。",
+    "oneLiner": "≤16 字的一句话钩子",
+    "tags": ["家庭教育", "<主题词>", "<主题词>"],
+    "stats": {"pages": 308, "chapters": 22, "words": "22.3万字"},
+    "source": "D:/路径/<书名>.pdf",
+    "detailDir": "D:/路径/.拆解-<书名>",
+    "addedAt": "2026-12-09"
+  },
+  "themes": {
+    "parents-first": {
+      "note": "本书在这个主题下的具体贡献：一个机制、一个反例或一组工具，40–90 字。",
+      "nodeIds": ["claim:core", "concept:ego"]
+    },
+    "emotion-repair": {
+      "note": "不要把 note 写成「本书也强调情绪」——要写出差别。",
+      "nodeIds": ["shift:emotion-feeling"]
+    }
+  }
+}
